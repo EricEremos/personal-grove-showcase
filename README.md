@@ -2,9 +2,9 @@
 
 ![“A home for your notes.” The Korean Personal Grove library appears as a tabbed page in a green notebook.](https://raw.githubusercontent.com/EricEremos/EricEremos/main/work/personal-grove/cover.jpg)
 
-I built a local Mac workspace for comparing edits with the source note, spotting changes made in the meantime and recording the writer’s decision.
+Sometimes I’m halfway through reviewing an edit when the original note changes. Now I have two questions. Is the suggestion any good, and does it still fit?
 
-If someone changes the original while a suggestion is under review, the writer can see which version the suggestion was based on.
+I built Personal Grove as a local Mac workspace. It shows the note the suggestion was based on, flags changes since then and records the writer’s decision.
 
 ---
 
